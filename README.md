@@ -26,10 +26,10 @@ Jídlo se pak „vyrábí“ na barevném **jezdicím pásu**: nádoba jede od s
 ## Jak to používat
 
 1. Všechny telefony připoj na **stejnou Wi-Fi**.
-2. Na jednom telefonu vyber **Zaměstnanec**, na ostatních **Zákazník**, a pojmenuj je (třeba *Kuchyně*, *Stůl 1*, *Stůl 2*).
+2. Na telefonech zákazníků vyber **Zákazník** a pojmenuj je (třeba *Stůl 1*, *Stůl 2*). Na telefonu zaměstnance vyber **Zaměstnanec**, zadej heslo a napiš jméno s *Pan* nebo *Paní*.
 3. Nahoře je vidět, jestli je telefon **Aktivní**, nebo **Neaktivní**. Klepni na to a ukážou se telefony na Wi-Fi. Dej **Připojit**.
    Funguje to i obráceně: zaměstnanec si najde zákazníka a pošle mu pozvánku.
-4. Dole je lišta **Home** a **Chaty**.
+4. Dole je lišta **Home**, **Chaty** a **Profil** (jméno telefonu a Zákazník / Zaměstnanec).
    - **Home** u zákazníka: moje objednávky s časem a menu. U zaměstnance: všechny objednávky.
    - **Chaty**: zprávy mezi zákazníkem a zaměstnancem. Rychlé otázky a odpovědi jsou na jedno klepnutí.
 5. Zákazník klikne na **Objednat** a zaměstnanci zazvoní telefon.
