@@ -7,7 +7,7 @@ Jídlo se pak „vyrábí“ na barevném **jezdicím pásu**: nádoba jede od s
 |---|---|---|
 | ![](docs/linka-toast.png) | ![](docs/linka-volska-oka.png) | ![](docs/zamestnanec.png) |
 
-## Menu
+## 🍽️ Menu
 
 | Jídlo | Cena | Stanice na pásu |
 |---|---|---|
@@ -20,23 +20,25 @@ Jídlo se pak „vyrábí“ na barevném **jezdicím pásu**: nádoba jede od s
 **[Stáhnout nejnovější APK](https://github.com/ItzStepix/restaurace-apk/releases/latest)** (Android 7.0 a novější)
 
 1. Na telefonu stáhni `restaurace.apk`.
-2. Otevři ho. Když se Android zeptá, povol *Instalace neznámých aplikací* pro prohlížeč nebo správce souborů.
+2. Otevři ho. Když se Android zeptá, povol *Instalace neznámých aplikací*.
 3. Udělej to na všech telefonech v restauraci.
 
-## Jak to používat
+## 📱 Jak to funguje
 
-1. Všechny telefony připoj na **stejnou Wi-Fi**.
-2. Na telefonech zákazníků vyber **Zákazník** a pojmenuj je (třeba *Stůl 1*, *Stůl 2*). Na telefonu zaměstnance vyber **Zaměstnanec**, zadej heslo a napiš jméno s *Pan* nebo *Paní*.
-3. Nahoře je vidět, jestli je telefon **Aktivní**, nebo **Neaktivní**. Klepni na to a ukážou se telefony na Wi-Fi. Dej **Připojit**.
-   Funguje to i obráceně: zaměstnanec si najde zákazníka a pošle mu pozvánku.
-4. Dole je lišta **Home**, **Chaty** a **Profil** (jméno telefonu a Zákazník / Zaměstnanec).
-   - **Home** u zákazníka: moje objednávky s časem a menu. U zaměstnance: všechny objednávky.
-   - **Chaty**: zprávy mezi zákazníkem a zaměstnancem. Rychlé otázky a odpovědi jsou na jedno klepnutí.
-5. Zákazník klikne na **Objednat** a zaměstnanci zazvoní telefon.
-6. Zaměstnanec nastaví čas tlačítky **−5 s** a **+5 s** (2× = 10 s) a dá **Start**.
-7. Až čas doběhne, jídlo dojede na **Výdej**. Zaměstnanec klikne **Odneseno**.
+- 📶 Všechny telefony musí být na **stejné Wi-Fi**.
+- 🙋 **Zákazník** nemá jméno. Sám se připojí k zaměstnanci, který má **nejmíň zákazníků**, a dostane číslo (Zákazník 1, 2…).
+- 🧑‍🍳 **Zaměstnanec** se odemyká **heslem** a jmenuje se *Pan …* nebo *Paní …*.
+- 🔒 Po **3 špatných heslech** se heslo zamkne (5 min, 15 min, 1 h) a **všem zaměstnancům** to cinkne.
+- 🏠 Dole je **Home**, **Chaty** a **Profil**.
+- ⏱️ Zaměstnanec nastaví čas **−5 s / +5 s** a dá **Start**. Jídlo dojede na **Výdej**.
+- 💬 V chatu jsou rychlé zprávy na jedno klepnutí.
 
-K jednomu zaměstnanci se může připojit víc zákazníků najednou.
+## 📌 Telefon jen pro restauraci
+
+- Appka se při spuštění **připne**. Android se zeptá „Připnout aplikaci?“, dej **OK**.
+- Pak nejde odejít, stáhnout horní lištu ani přepnout na jinou appku.
+- Vypnout ji umí jen zaměstnanec: tajným gestem a heslem.
+- 💡 Tip: v nastavení telefonu zapni *Připnutí aplikace* a *Před odepnutím požádat o PIN*. Pak appku nikdo jiný neodepne ani tlačítky telefonu.
 
 **Telefony se nevidí?** Některé Wi-Fi pro hosty telefony mezi sebou blokují. Pak použij domácí Wi-Fi nebo hotspot z telefonu.
 
