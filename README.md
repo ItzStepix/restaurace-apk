@@ -30,7 +30,7 @@ Jídlo se pak „vyrábí“ na barevném **jezdicím pásu**: nádoba jede od s
 - 🧑‍🍳 **Zaměstnanec** se odemyká **heslem** a jmenuje se *Pan …* nebo *Paní …*.
 - 🔒 Po **3 špatných heslech** se heslo zamkne (5 min, 15 min, 1 h) a **všem zaměstnancům** to cinkne.
 - 🏠 Dole je **Home**, **Chaty** a **Profil**.
-- ⏱️ Zaměstnanec nastaví čas **−5 s / +5 s** a dá **Start**. Jídlo dojede na **Výdej**.
+- ⏱️ Každá objednávka má předem **10 minut**. Zaměstnanec to upraví **−10 s / +10 s** a dá **Start**. Jídlo dojede na **Výdej**.
 - 💬 V chatu jsou rychlé zprávy na jedno klepnutí.
 
 ## 📌 Telefon jen pro restauraci
