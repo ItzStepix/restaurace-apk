@@ -1,14 +1,19 @@
 # 🍳 ItzStepix's – appka pro restauraci (Android)
 
-Appka pro restauraci se dvěma druhy telefonů: **Zákazník** objednává z menu, **Zaměstnanec** dostává objednávky.
-Zákazník klikne na *Objednat* a zaměstnanci zazvoní telefon. Zaměstnanec nastaví, za jak dlouho bude jídlo hotové.
-Odpočet pak běží na obou telefonech a u zákazníka mezitím vaří pět barevných maskotů-kuchařů.
+Appka pro restauraci: **Zákazník** objednává z menu, **Zaměstnanec** dostává objednávky a nastavuje čas.
+Jídlo se pak „vyrábí“ na barevném **jezdicím pásu**: nádoba jede od stanice ke stanici a stroje do ní přidávají přísady.
 
-![Maskoti](docs/maskoti.png)
+| Toast na pásu | Volská oka na pásu | Zaměstnanec |
+|---|---|---|
+| ![](docs/linka-toast.png) | ![](docs/linka-volska-oka.png) | ![](docs/zamestnanec.png) |
 
-| Výběr | Menu | Hledání telefonů | Vaření | Zaměstnanec |
-|---|---|---|---|---|
-| ![](docs/1-vyber.png) | ![](docs/2-menu.png) | ![](docs/3-hledani.png) | ![](docs/4-vareni.png) | ![](docs/5-zamestnanec.png) |
+## Menu
+
+| Jídlo | Cena | Stanice na pásu |
+|---|---|---|
+| Míchaná vajíčka | 45 Kč | vajíčka → sůl a máslo → míchání → pečení → pažitka |
+| Volská oka | 40 Kč | máslo → vajíčka → sůl a pepř → pečení |
+| Toast | 50 Kč | toast → kečup → půlka sýra → šunka → toast → zapékání |
 
 ## ⬇️ Stažení
 
@@ -21,21 +26,21 @@ Odpočet pak běží na obou telefonech a u zákazníka mezitím vaří pět bar
 ## Jak to používat
 
 1. Všechny telefony připoj na **stejnou Wi-Fi**.
-2. Na jednom telefonu vyber **Zaměstnanec**, na ostatních **Zákazník**. Appka si to zapamatuje.
-3. Nahoře je vidět, jestli je telefon **Aktivní** (připojený), nebo **Neaktivní**.
-4. Klepni na to a ukážou se telefony na Wi-Fi. Zákazník si vybere zaměstnance a dá **Připojit**.
+2. Na jednom telefonu vyber **Zaměstnanec**, na ostatních **Zákazník**, a pojmenuj je (třeba *Kuchyně*, *Stůl 1*, *Stůl 2*).
+3. Nahoře je vidět, jestli je telefon **Aktivní**, nebo **Neaktivní**. Klepni na to a ukážou se telefony na Wi-Fi. Dej **Připojit**.
    Funguje to i obráceně: zaměstnanec si najde zákazníka a pošle mu pozvánku.
-5. K jednomu zaměstnanci se může připojit víc zákazníků najednou.
-6. Zákazník klikne na **Objednat** a zaměstnanci zazvoní a zavibruje telefon.
-7. Zaměstnanec vybere čas (1–15 minut). Až doběhne, zákazník uvidí **Hotovo!** a zaměstnanec klikne **Odneseno**.
+4. Dole je lišta **Home** a **Chaty**.
+   - **Home** u zákazníka: moje objednávky s časem a menu. U zaměstnance: všechny objednávky.
+   - **Chaty**: zprávy mezi zákazníkem a zaměstnancem. Rychlé otázky a odpovědi jsou na jedno klepnutí.
+5. Zákazník klikne na **Objednat** a zaměstnanci zazvoní telefon.
+6. Zaměstnanec nastaví čas tlačítkem **+5 s** (2× = 10 s, nebo **+1 min**) a dá **Spustit pás**.
+7. Až čas doběhne, jídlo dojede na **Výdej**. Zaměstnanec klikne **Odneseno**.
+
+K jednomu zaměstnanci se může připojit víc zákazníků najednou.
 
 **Telefony se nevidí?** Některé Wi-Fi pro hosty telefony mezi sebou blokují. Pak použij domácí Wi-Fi nebo hotspot z telefonu.
 
-## Maskoti
-
-**Rajče** (šéfkuchař, míchá) · **Sluníčko** (rozbíjí vajíčka) · **Okurka** (solí) · **Borůvka** (hlídá stopky) · **Švestka** (nosí talíř)
-
 ---
 
-Vytvořeno v [Godotu](https://godotengine.org). Bez reklam a bez účtů. Nic neodchází mimo vaši Wi-Fi.
-Zdrojový kód je v soukromém repozitáři.
+Vytvořeno v [Godotu](https://godotengine.org), písmo [Nunito](https://github.com/googlefonts/nunito) (SIL Open Font License).
+Bez reklam a bez účtů. Nic neodchází mimo vaši Wi-Fi. Zdrojový kód je v soukromém repozitáři.
