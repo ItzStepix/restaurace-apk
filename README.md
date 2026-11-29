@@ -33,7 +33,7 @@ Jídlo se pak „vyrábí“ na barevném **jezdicím pásu**: nádoba jede od s
    - **Home** u zákazníka: moje objednávky s časem a menu. U zaměstnance: všechny objednávky.
    - **Chaty**: zprávy mezi zákazníkem a zaměstnancem. Rychlé otázky a odpovědi jsou na jedno klepnutí.
 5. Zákazník klikne na **Objednat** a zaměstnanci zazvoní telefon.
-6. Zaměstnanec nastaví čas tlačítkem **+5 s** (2× = 10 s, nebo **+1 min**) a dá **Spustit pás**.
+6. Zaměstnanec nastaví čas tlačítky **−5 s** a **+5 s** (2× = 10 s) a dá **Start**.
 7. Až čas doběhne, jídlo dojede na **Výdej**. Zaměstnanec klikne **Odneseno**.
 
 K jednomu zaměstnanci se může připojit víc zákazníků najednou.
