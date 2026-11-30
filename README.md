@@ -33,6 +33,7 @@ Zákazník mezitím vidí hotové jídlo ve 3D vitríně a pod ním odpočet.
 - 🏠 Dole je **Home**, **Chaty** a **Profil**.
 - ⏱️ Každá objednávka má předem **10 minut**. Zaměstnanec to upraví **−10 s / +10 s** a dá **Start**.
 - 🍞 Zákazník vidí hotové jídlo ve **3D vitríně**, pod ním odpočet a krátké popisky.
+- 🧾 Zaměstnanec vidí **účet** každého zákazníka. Tlačítko **Odešel** ukáže, kolik zaplatit, a telefon zákazníka připraví pro dalšího hosta.
 - 💬 V chatu jsou rychlé zprávy na jedno klepnutí.
 
 ## 📌 Telefon jen pro restauraci
