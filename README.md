@@ -34,7 +34,10 @@ Zákazník mezitím vidí hotové jídlo ve 3D vitríně a pod ním odpočet.
 - 🏠 Dole je **Home**, **Chaty** a **Profil**.
 - ⏱️ Každá objednávka má předem **10 minut**. Zaměstnanec to upraví **−10 s / +10 s** a dá **Start**.
 - 🍞 Zákazník vidí hotové jídlo ve **3D vitríně**, pod ním odpočet a krátké popisky.
-- 🖼️ Menu má **obrázky**, **poznámky** (třeba „bez sýra“) a **počet kusů**.
+- 🛒 Menu jsou **dlaždice** s obrázky. Klepnutím se jídlo přidá do **košíku** a vše se objedná najednou.
+- 🙋 Host vidí **„Číšník jde k vám“** a **„Číšník servíruje“**.
+- 📱 Zaměstnanec má záložku **Telefony**: baterie a obrazovka každého telefonu pro hosty.
+- ✏️ Zaměstnanec si v appce **přidá jídlo** a vlastní **rychlé odpovědi**.
 - 🔔 Zákazník může **zavolat obsluhu** a po jídle dát **hodnocení**.
 - 🚫 Zaměstnanec může označit jídlo jako **Došlo**.
 - 🪑 Zaměstnanec nastaví telefonu **číslo stolu** a pak všude vidí „Stůl 3“.
