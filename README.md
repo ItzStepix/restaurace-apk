@@ -37,6 +37,7 @@ Zákazník mezitím vidí hotové jídlo ve 3D vitríně a pod ním odpočet.
 - 🖼️ Menu má **obrázky**, **poznámky** (třeba „bez sýra“) a **počet kusů**.
 - 🔔 Zákazník může **zavolat obsluhu** a po jídle dát **hodnocení**.
 - 🚫 Zaměstnanec může označit jídlo jako **Došlo**.
+- 🪑 Zaměstnanec nastaví telefonu **číslo stolu** a pak všude vidí „Stůl 3“.
 - 🧾 Zaměstnanec vidí **účet** každého zákazníka. Tlačítko **Odešel** ukáže, kolik zaplatit, a telefon zákazníka připraví pro dalšího hosta.
 - 💬 V chatu jsou rychlé zprávy na jedno klepnutí.
 
