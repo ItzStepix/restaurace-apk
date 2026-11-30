@@ -1,19 +1,20 @@
 # 🍳 ItzStepix's – appka pro restauraci (Android)
 
 Appka pro restauraci: **Zákazník** objednává z menu, **Zaměstnanec** dostává objednávky a nastavuje čas.
-Jídlo se pak „vyrábí“ na barevném **jezdicím pásu**: nádoba jede od stanice ke stanici a stroje do ní přidávají přísady.
+Zákazník mezitím vidí hotové jídlo ve 3D vitríně a pod ním odpočet.
 
-| Toast na pásu | Volská oka na pásu | Zaměstnanec |
+| Toast | Míchaná vajíčka | Zaměstnanec |
 |---|---|---|
-| ![](docs/linka-toast.png) | ![](docs/linka-volska-oka.png) | ![](docs/zamestnanec.png) |
+| ![](docs/vitrina-toast.png) | ![](docs/vitrina-michana-vajicka.png) | ![](docs/zamestnanec.png) |
 
 ## 🍽️ Menu
 
-| Jídlo | Cena | Stanice na pásu |
-|---|---|---|
-| Míchaná vajíčka | 45 Kč | vajíčka → sůl a máslo → míchání → pečení → pažitka |
-| Volská oka | 40 Kč | máslo → vajíčka → sůl a pepř → pečení |
-| Toast | 50 Kč | toast → kečup → půlka sýra → šunka → toast → zapékání |
+| | Cena |
+|---|---|
+| 🍳 Míchaná vajíčka | 45 Kč |
+| 🍳 Volská oka | 40 Kč |
+| 🍞 Toast | 50 Kč |
+| 💧 Voda | 10 Kč |
 
 ## ⬇️ Stažení
 
@@ -30,7 +31,8 @@ Jídlo se pak „vyrábí“ na barevném **jezdicím pásu**: nádoba jede od s
 - 🧑‍🍳 **Zaměstnanec** se odemyká **heslem** a jmenuje se *Pan …* nebo *Paní …*.
 - 🔒 Po **3 špatných heslech** se heslo zamkne (5 min, 15 min, 1 h) a **všem zaměstnancům** to cinkne.
 - 🏠 Dole je **Home**, **Chaty** a **Profil**.
-- ⏱️ Každá objednávka má předem **10 minut**. Zaměstnanec to upraví **−10 s / +10 s** a dá **Start**. Jídlo dojede na **Výdej**.
+- ⏱️ Každá objednávka má předem **10 minut**. Zaměstnanec to upraví **−10 s / +10 s** a dá **Start**.
+- 🍞 Zákazník vidí hotové jídlo ve **3D vitríně**, pod ním odpočet a krátké popisky.
 - 💬 V chatu jsou rychlé zprávy na jedno klepnutí.
 
 ## 📌 Telefon jen pro restauraci
