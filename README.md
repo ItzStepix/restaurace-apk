@@ -27,6 +27,7 @@ Zákazník mezitím vidí hotové jídlo ve 3D vitríně a pod ním odpočet.
 ## 📱 Jak to funguje
 
 - 📶 Všechny telefony musí být na **stejné Wi-Fi**.
+- 👆 Telefon pro hosty je jako **objednávací tabule**: „Klikněte zde a objednejte“ → menu → **Zaplatit** → recenze → „Obsluha si jde pro telefon“.
 - 🙋 **Zákazník** nemá jméno. Sám se připojí k zaměstnanci, který má **nejmíň zákazníků**, a dostane číslo (Zákazník 1, 2…).
 - 🧑‍🍳 **Zaměstnanec** se odemyká **heslem** a jmenuje se *Pan …* nebo *Paní …*.
 - 🔒 Po **3 špatných heslech** se heslo zamkne (5 min, 15 min, 1 h) a **všem zaměstnancům** to cinkne.
