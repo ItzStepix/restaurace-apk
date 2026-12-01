@@ -1,11 +1,11 @@
 # 🍳 ItzStepix's – appka pro restauraci (Android)
 
 Appka pro restauraci: **Zákazník** objednává z menu, **Zaměstnanec** dostává objednávky a nastavuje čas.
-Zákazník mezitím vidí hotové jídlo ve 3D vitríně a pod ním odpočet.
+Zákazník mezitím vidí v záložce **Čekání** velký odpočet.
 
-| Toast | Míchaná vajíčka | Zaměstnanec |
+| Úvod | Čekání | Zaměstnanec |
 |---|---|---|
-| ![](docs/vitrina-toast.png) | ![](docs/vitrina-michana-vajicka.png) | ![](docs/zamestnanec.png) |
+| ![](docs/uvod.png) | ![](docs/cekani.png) | ![](docs/zamestnanec.png) |
 
 ## 🍽️ Menu
 
@@ -27,14 +27,13 @@ Zákazník mezitím vidí hotové jídlo ve 3D vitríně a pod ním odpočet.
 ## 📱 Jak to funguje
 
 - 📶 Všechny telefony musí být na **stejné Wi-Fi**.
-- 👆 Telefon pro hosty je jako **objednávací tabule**: „Klikněte zde a objednejte“ → menu → **Zaplatit** → recenze → „Obsluha si jde pro telefon“.
+- 👆 Telefon pro hosty je jako **objednávací tabule**: černý úvod s logem a jezdícími obrázky jídel, „Klikněte zde a objednejte“ → menu → **Zaplatit** → recenze → „Obsluha si jde pro telefon“.
 - 🙋 **Zákazník** nemá jméno. Sám se připojí k zaměstnanci, který má **nejmíň zákazníků**, a dostane číslo (Zákazník 1, 2…).
 - 🧑‍🍳 **Zaměstnanec** se odemyká **heslem** a jmenuje se *Pan …* nebo *Paní …*.
 - 🔒 Po **3 špatných heslech** se heslo zamkne (5 min, 15 min, 1 h) a **všem zaměstnancům** to cinkne.
-- 🏠 Dole je **Home**, **Chaty** a **Profil**.
+- 🏠 Host má dole **Home**, **Čekání** a **Chaty**. Zaměstnanec **Home**, **Chaty**, **Telefony** a **Profil**.
 - ⏱️ Každá objednávka má předem **10 minut**. Zaměstnanec to upraví **−10 s / +10 s** a dá **Start**.
-- 🍞 Zákazník vidí hotové jídlo ve **3D vitríně**, pod ním odpočet a krátké popisky.
-- 🇬🇧 Telefon pro hosty umí **česky i anglicky** (Čeština / English na úvodní obrazovce).
+- ⏳ V **Čekání** host vidí černé dlaždice s bílým odpočtem a pod ním název jídla.
 - 🗑️ Host může **zrušit objednávku**, dokud ji zaměstnanec nespustí.
 - 🛒 Menu jsou **dlaždice** s obrázky. Klepnutím se jídlo přidá do **košíku** a vše se objedná najednou.
 - 🙋 Host vidí **„Číšník jde k vám“** a **„Číšník servíruje“**.
