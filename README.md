@@ -30,11 +30,15 @@ Zákazník mezitím vidí v záložce **Čekání** velký odpočet.
 - 👆 Telefon pro hosty je jako **objednávací tabule**: černý úvod s logem a jezdícími obrázky jídel, „Klikněte zde a objednejte“ → menu → **Zaplatit** → recenze → „Obsluha si jde pro telefon“.
 - 🙋 **Zákazník** nemá jméno. Sám se připojí k zaměstnanci, který má **nejmíň zákazníků**, a dostane číslo (Zákazník 1, 2…).
 - 🧑‍🍳 **Zaměstnanec** se odemyká **heslem** a jmenuje se *Pan …* nebo *Paní …*.
-- 🔒 Po **3 špatných heslech** se heslo zamkne (5 min, 15 min, 1 h) a **všem zaměstnancům** to cinkne.
+- 🔒 Po **3 špatných heslech** se heslo zamkne (5 min, 15 min, 1 h) a **všem zaměstnancům** to zavibruje.
 - 🏠 Host má dole **Home**, **Čekání** a **Chaty**. Zaměstnanec **Home**, **Chaty**, **Telefony** a **Profil**.
 - ⏱️ Každá objednávka má předem **10 minut**. Zaměstnanec to upraví **−10 s / +10 s** a dá **Start**.
 - ⏳ V **Čekání** host vidí černé dlaždice s bílým odpočtem a pod ním název jídla.
 - 🗑️ Host může **zrušit objednávku**, dokud ji zaměstnanec nespustí.
+- 💬 Host může za návštěvu napsat **5 zpráv**, zaměstnanec kolik chce. Nepřečtené zprávy: **Chaty (1)** … **Chaty (9+)**.
+- 📡 Když se telefon hosta odpojí, zaměstnanci zavibruje **„Stůl 3 se odpojil“**.
+- 📳 Appka nemá zvuky, jen **vibrace**.
+- ⚫ Černobílé ikony **Material Symbols** a plynulé přepínání záložek.
 - 🛒 Menu jsou **dlaždice** s obrázky. Klepnutím se jídlo přidá do **košíku** a vše se objedná najednou.
 - 🙋 Host vidí **„Číšník jde k vám“** a **„Číšník servíruje“**.
 - 📱 Zaměstnanec má záložku **Telefony**: baterie a obrazovka každého telefonu pro hosty.
@@ -56,5 +60,5 @@ Zákazník mezitím vidí v záložce **Čekání** velký odpočet.
 
 ---
 
-Vytvořeno v [Godotu](https://godotengine.org), písmo [Nunito](https://github.com/googlefonts/nunito) (SIL Open Font License).
+Vytvořeno v [Godotu](https://godotengine.org), písmo [Nunito](https://github.com/googlefonts/nunito) (SIL Open Font License), ikony [Material Symbols](https://github.com/google/material-design-icons) (Apache 2.0).
 Bez reklam a bez účtů. Nic neodchází mimo vaši Wi-Fi. Zdrojový kód je v soukromém repozitáři.
