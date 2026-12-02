@@ -3,7 +3,7 @@
 Appka pro restauraci: **Zákazník** objednává z menu, **Zaměstnanec** dostává objednávky a nastavuje čas.
 Zákazník mezitím vidí v záložce **Čekání** velký odpočet.
 
-| Úvod | Čekání | Zaměstnanec |
+| Menu | Účet | Zaměstnanec |
 |---|---|---|
 | ![](docs/uvod.png) | ![](docs/cekani.png) | ![](docs/zamestnanec.png) |
 
@@ -31,7 +31,9 @@ Zákazník mezitím vidí v záložce **Čekání** velký odpočet.
 - 🙋 **Zákazník** nemá jméno. Sám se připojí k zaměstnanci, který má **nejmíň zákazníků**, a dostane číslo (Zákazník 1, 2…).
 - 🧑‍🍳 **Zaměstnanec** se odemyká **heslem** a jmenuje se *Pan …* nebo *Paní …*.
 - 🔒 Po **3 špatných heslech** se heslo zamkne (5 min, 15 min, 1 h) a **všem zaměstnancům** to zavibruje.
-- 🏠 Host má dole **Home**, **Čekání** a **Chaty**. Zaměstnanec **Home**, **Chaty**, **Telefony** a **Profil**.
+- 🏠 Host má dole **Home** (menu), **Čekání**, **Účet** a **Chaty**, nahoře tlačítko **Zavolat**. Zaměstnanec má **Home** (objednávky), **Hosté**, **Chaty**, **Telefony** a **Profil**.
+- ⏸️ Objednávka jde dát na **pauzu**, host pak vidí „Chvilku…“.
+- 🖼️ V Telefonech je **velký náhled** obrazovky hosta a telefon jde **zamknout**.
 - ⏱️ Každá objednávka má předem **10 minut**. Zaměstnanec to upraví **−10 s / +10 s** a dá **Start**.
 - ⏳ V **Čekání** host vidí černé dlaždice s bílým odpočtem a pod ním název jídla.
 - 🗑️ Host může **zrušit objednávku**, dokud ji zaměstnanec nespustí.
