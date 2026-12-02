@@ -33,6 +33,7 @@ Zákazník mezitím vidí v záložce **Čekání** velký odpočet.
 - 🔒 Po **3 špatných heslech** se heslo zamkne (5 min, 15 min, 1 h) a **všem zaměstnancům** to zavibruje.
 - 🏠 Záložky jsou ve sloupci vpravo. Host má **Menu**, **Čekání**, **Chaty** a **Hodnocení**, nahoře tlačítko **Zavolat**. Zaměstnanec má **Objednávky**, **Hosté** (i s obrazovkami telefonů), **Chaty**, **Hodnocení** a **Profil**.
 - ⭐ **Hodnocení**: průměr nahoře a anonymní hosté s hvězdičkami. Host může jednou za návštěvu dát hvězdičky.
+- 👆 Posouvání prstem nic nezmáčkne, seznamy jdou posouvat odkudkoliv.
 - 🔢 Každá objednávka má **číslo** (#12) a zaměstnanec vidí, jak dlouho čeká („3 min“).
 - 📶 Bez Wi-Fi host uvidí **„Špatné připojení“**.
 - ⏸️ Objednávka jde dát na **pauzu**, host pak vidí „Chvilku…“.
