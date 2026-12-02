@@ -36,7 +36,8 @@ Zákazník mezitím vidí v záložce **Čekání** velký odpočet.
 - ⏳ V **Čekání** host vidí černé dlaždice s bílým odpočtem a pod ním název jídla.
 - 🗑️ Host může **zrušit objednávku**, dokud ji zaměstnanec nespustí.
 - 💬 Host může za návštěvu napsat **5 zpráv**, zaměstnanec kolik chce. Nepřečtené zprávy: **Chaty (1)** … **Chaty (9+)**.
-- 📡 Když se telefon hosta odpojí, zaměstnanci zavibruje **„Stůl 3 se odpojil“**.
+- 📡 Když se telefon hosta odpojí, zaměstnanci zavibruje **„Stůl 3 se odpojil“**. Po výpadku Wi-Fi se telefon vrátí ke stejnému zaměstnanci a nic se neztratí.
+- 🔐 Host vidí jen **svoje** objednávky a svůj účet.
 - 📳 Appka nemá zvuky, jen **vibrace**.
 - ⚫ Černobílé ikony **Material Symbols** a plynulé přepínání záložek.
 - 🛒 Menu jsou **dlaždice** s obrázky. Klepnutím se jídlo přidá do **košíku** a vše se objedná najednou.
