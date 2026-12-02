@@ -27,12 +27,12 @@ Zákazník mezitím vidí v záložce **Čekání** velký odpočet.
 ## 📱 Jak to funguje
 
 - 📶 Všechny telefony musí být na **stejné Wi-Fi**.
-- 👆 Telefon pro hosty je jako **objednávací tabule**: černý úvod s logem a jezdícími obrázky jídel, „Klikněte zde a objednejte“ → menu → **Zaplatit** → recenze → „Obsluha si jde pro telefon“.
+- 👆 Telefon pro hosty je jako **objednávací tabule**: černý úvod s logem a jezdícími obrázky jídel, „Klikněte zde a objednejte“ → menu → Čekání. Když host odejde, zaměstnanec dá **Odešel**.
 - 🙋 **Zákazník** nemá jméno. Sám se připojí k zaměstnanci, který má **nejmíň zákazníků**, a dostane číslo (Zákazník 1, 2…).
 - 🧑‍🍳 **Zaměstnanec** se odemyká **heslem** a jmenuje se *Pan …* nebo *Paní …*.
 - 🔒 Po **3 špatných heslech** se heslo zamkne (5 min, 15 min, 1 h) a **všem zaměstnancům** to zavibruje.
-- 🏠 Záložky jsou ve sloupci vpravo. Host má **Home** (menu), **Čekání**, **Účet**, **Chaty** a **Hodnocení**, nahoře tlačítko **Zavolat**. Zaměstnanec má **Home** (objednávky), **Hosté**, **Chaty**, **Telefony**, **Hodnocení** a **Profil**.
-- ⭐ **Hodnocení**: průměr nahoře a anonymní hosté s hvězdičkami.
+- 🏠 Záložky jsou ve sloupci vpravo. Host má **Menu**, **Čekání**, **Chaty** a **Hodnocení**, nahoře tlačítko **Zavolat**. Zaměstnanec má **Objednávky**, **Hosté** (i s obrazovkami telefonů), **Chaty**, **Hodnocení** a **Profil**.
+- ⭐ **Hodnocení**: průměr nahoře a anonymní hosté s hvězdičkami. Host může jednou za návštěvu dát hvězdičky.
 - 🔢 Každá objednávka má **číslo** (#12) a zaměstnanec vidí, jak dlouho čeká („3 min“).
 - 📶 Bez Wi-Fi host uvidí **„Špatné připojení“**.
 - ⏸️ Objednávka jde dát na **pauzu**, host pak vidí „Chvilku…“.
@@ -50,7 +50,7 @@ Zákazník mezitím vidí v záložce **Čekání** velký odpočet.
 - ⚫ Černobílé ikony **Material Symbols** a plynulé přepínání záložek.
 - 🛒 Menu jsou **dlaždice** s obrázky. Klepnutím se jídlo přidá do **košíku** a vše se objedná najednou.
 - 🙋 Host vidí **„Číšník jde k vám“** a **„Číšník servíruje“**.
-- 📱 Zaměstnanec má záložku **Telefony**: baterie a obrazovka každého telefonu pro hosty.
+- 📱 V záložce **Hosté** je baterie a obrazovka každého telefonu pro hosty.
 - ✏️ Zaměstnanec si v appce **přidá jídlo** a vlastní **rychlé odpovědi**.
 - 🔔 Zákazník může **zavolat obsluhu** a po jídle dát **hodnocení**.
 - 🚫 Zaměstnanec může označit jídlo jako **Došlo**.
