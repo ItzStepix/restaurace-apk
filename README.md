@@ -38,7 +38,10 @@ Zákazník mezitím vidí v záložce **Čekání** velký odpočet.
 - 💬 Host může za návštěvu napsat **5 zpráv**, zaměstnanec kolik chce. Nepřečtené zprávy: **Chaty (1)** … **Chaty (9+)**.
 - 📡 Když se telefon hosta odpojí, zaměstnanci zavibruje **„Stůl 3 se odpojil“**. Po výpadku Wi-Fi se telefon vrátí ke stejnému zaměstnanci a nic se neztratí.
 - 🔐 Host vidí jen **svoje** objednávky a svůj účet.
-- 📳 Appka nemá zvuky, jen **vibrace**.
+- 📳 Appka nemá zvuky, jen **vibrace**. Každá věc vibruje jinak: objednávka 1×, volání 2×, placení 3×.
+- ⏱️ Objednávky jsou seřazené podle času, **nejmíň času nahoře**. Posledních 10 s karta jemně bliká červeně.
+- ↩️ **Odešel** jde 10 s vrátit. **Nový den** začne čísla hostů zase od 1.
+- 🎨 V Chatech má každý host barevné kolečko s číslem.
 - ⚫ Černobílé ikony **Material Symbols** a plynulé přepínání záložek.
 - 🛒 Menu jsou **dlaždice** s obrázky. Klepnutím se jídlo přidá do **košíku** a vše se objedná najednou.
 - 🙋 Host vidí **„Číšník jde k vám“** a **„Číšník servíruje“**.
