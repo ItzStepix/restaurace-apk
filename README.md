@@ -31,7 +31,7 @@ Zákazník mezitím vidí v záložce **Čekání** velký odpočet.
 - 🙋 **Zákazník** nemá jméno. Sám se připojí k zaměstnanci, který má **nejmíň zákazníků**, a dostane číslo (Zákazník 1, 2…).
 - 🧑‍🍳 **Zaměstnanec** se odemyká **heslem** a jmenuje se *Pan …* nebo *Paní …*.
 - 🔒 Po **3 špatných heslech** se heslo zamkne (5 min, 15 min, 1 h) a **všem zaměstnancům** to zavibruje.
-- 🏠 Záložky jsou ve sloupci vlevo. Host má **Home** (menu), **Čekání**, **Účet**, **Chaty** a **Hodnocení**, nahoře tlačítko **Zavolat**. Zaměstnanec má **Home** (objednávky), **Hosté**, **Chaty**, **Telefony**, **Hodnocení** a **Profil**.
+- 🏠 Záložky jsou ve sloupci vpravo. Host má **Home** (menu), **Čekání**, **Účet**, **Chaty** a **Hodnocení**, nahoře tlačítko **Zavolat**. Zaměstnanec má **Home** (objednávky), **Hosté**, **Chaty**, **Telefony**, **Hodnocení** a **Profil**.
 - ⭐ **Hodnocení**: průměr nahoře a anonymní hosté s hvězdičkami.
 - 🔢 Každá objednávka má **číslo** (#12) a zaměstnanec vidí, jak dlouho čeká („3 min“).
 - 📶 Bez Wi-Fi host uvidí **„Špatné připojení“**.
